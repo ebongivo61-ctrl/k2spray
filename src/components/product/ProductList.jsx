@@ -344,6 +344,7 @@ export default function ProductList({ initialProducts, selectedCategory }) {
                     <option value="k2-liquid-spray">K2 Liquid Spray</option>
                     <option value="k2-powder">K2 Powder</option>
                     <option value="etomidate">Etomidate</option>
+                    <option value="vapes-kpods">K-Pods &amp; Vapes</option>
                   </select>
                 </div>
 

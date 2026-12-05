@@ -9,7 +9,7 @@ import { FaArrowRight, FaArrowLeft, FaTruck, FaCheckCircle, FaFlask, FaGlobeAmer
 const slides = [
   {
     id: 0,
-    image: '/images/Laboratory-Science.jpg',
+    image: '/images/home/lab-scientists.jpg',
     imagePos: 'object-center',
     pill: { color: 'bg-sky-500/20 border-sky-400/30', dot: 'bg-sky-400', text: 'text-sky-300', label: 'K2 Paper Sheets' },
     headline: 'K2 Infused',
@@ -47,7 +47,7 @@ const slides = [
   },
   {
     id: 2,
-    image: '/images/MA_0449a.webp',
+    image: '/images/home/lab-glassware.jpg',
     imagePos: 'object-center',
     pill: { color: 'bg-sky-500/20 border-sky-400/30', dot: 'bg-sky-400', text: 'text-sky-300', label: 'K2 Powder' },
     headline: 'Cannabinoid',

@@ -32,7 +32,7 @@ export async function POST(request) {
     // Generate JWT token
     const token = jwt.sign(
       { id: user._id },
-      process.env.JWT_SECRET || 'k2paperliquid-secret-key',
+      process.env.JWT_SECRET || 'k2paperk2spray-secret-key',
       { expiresIn: '30d' }
     );
     

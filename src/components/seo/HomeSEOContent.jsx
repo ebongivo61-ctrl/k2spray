@@ -6,7 +6,7 @@ export default function HomeSEOContent() {
           Buy K2 Paper Sheets, K2 Liquid Spray & K2 Powder Online
         </h2>
         <p className="text-gray-900 text-sm leading-relaxed mb-6 text-center max-w-2xl mx-auto">
-          K2PaperLiquid.com supplies premium K2 paper sheets, K2 liquid spray and cannabinoid K2 powder with discreet packaging and fast worldwide delivery.
+          K2PaperK2Spray.com supplies premium K2 paper sheets, K2 liquid spray and cannabinoid K2 powder with discreet packaging and fast worldwide delivery.
         </p>
 
         <div className="grid md:grid-cols-2 gap-6 mt-10">

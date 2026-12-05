@@ -24,7 +24,7 @@ export default function WhatsAppButton() {
           </a>
 
           {/* Tooltip */}
-          <span className="absolute left-full ml-3 top-1/2 -translate-y-1/2 bg-gray-50 text-white px-4 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+          <span className="absolute left-full ml-3 top-1/2 -translate-y-1/2 bg-ink text-white px-4 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
             Chat with us on WhatsApp
           </span>
         </div>
@@ -37,7 +37,7 @@ export default function WhatsAppButton() {
             href={telegramUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="block bg-sky-500 hover:bg-sky-400 text-white rounded-full p-4 shadow-2xl transition-all duration-300 hover:shadow-sky-500/50 relative"
+            className="block bg-sky-600 hover:bg-sky-500 text-white rounded-full p-4 shadow-2xl transition-all duration-300 hover:shadow-sky-500/50 relative"
             aria-label="Chat with us on Telegram"
           >
             <FaTelegramPlane className="text-3xl" aria-hidden="true" />
@@ -47,7 +47,7 @@ export default function WhatsAppButton() {
           </a>
 
           {/* Tooltip */}
-          <span className="absolute right-full mr-3 top-1/2 -translate-y-1/2 bg-gray-50 text-white px-4 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
+          <span className="absolute right-full mr-3 top-1/2 -translate-y-1/2 bg-ink text-white px-4 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none">
             Chat with us on Telegram
           </span>
         </div>

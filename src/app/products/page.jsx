@@ -11,31 +11,31 @@ export async function generateMetadata({ searchParams }) {
   const category = params?.category || '';
   
   // Always use /products as canonical to avoid duplicate content from query params
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://k2paperliquid.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2paperk2spray.com';
   const catLabel = categoryMeta[category.toLowerCase()]?.label || category;
   
   const categoryKeywords = catLabel
     ? `${catLabel.toLowerCase()}, ${catLabel.toLowerCase()} for sale, buy ${catLabel.toLowerCase()}`
-    : 'k2 paper sheets, k2 liquid spray, k2 powder, etomidate, etomidate powder, buy etomidate, buy k2 online, k2 spice paper, k2 spray for sale';
+    : 'k2 paper sheets, k2 liquid spray, k2 powder, etomidate, etomidate powder, buy etomidate, k-pods, etomidate vape, vape pods, buy k2 online, k2 spice paper, k2 spray for sale';
 
   return {
     metadataBase: new URL(baseUrl),
     title: catLabel
-      ? `Buy ${catLabel} Online | K2PaperLiquid`
-      : 'K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate for Sale | K2PaperLiquid',
+      ? `Buy ${catLabel} Online | K2PaperK2Spray`
+      : 'K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate for Sale | K2PaperK2Spray',
     description: catLabel
-      ? `Buy premium ${catLabel.toLowerCase()} online at K2PaperLiquid. Strong, consistent quality with discreet worldwide shipping.`
-      : 'Buy K2 paper sheets, K2 liquid spray, K2 powder and etomidate online. Premium quality, discreet packaging and fast worldwide delivery from K2PaperLiquid.',
-    keywords: `${categoryKeywords}, k2 paper, k2 spray, k2 liquid, k2 powder, k2 spice, cannabinoids k2, etomidate, etomidate powder, k2paperliquid`,
+      ? `Buy premium ${catLabel.toLowerCase()} online at K2PaperK2Spray. Strong, consistent quality with discreet worldwide shipping.`
+      : 'Buy K2 paper sheets, K2 liquid spray, K2 powder and etomidate online. Premium quality, discreet packaging and fast worldwide delivery from K2PaperK2Spray.',
+    keywords: `${categoryKeywords}, k2 paper, k2 spray, k2 liquid, k2 powder, k2 spice, cannabinoids k2, etomidate, etomidate powder, k-pods, etomidate vape, k2paperk2spray`,
     alternates: {
       canonical: '/products', // Always point to /products to avoid duplicate content from query params
     },
     openGraph: {
       title: catLabel
-        ? `Buy ${catLabel} Online | K2PaperLiquid`
-        : 'K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate for Sale | K2PaperLiquid',
+        ? `Buy ${catLabel} Online | K2PaperK2Spray`
+        : 'K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate for Sale | K2PaperK2Spray',
       description: catLabel
-        ? `Browse premium ${catLabel.toLowerCase()} at K2PaperLiquid. Discreet worldwide shipping.`
+        ? `Browse premium ${catLabel.toLowerCase()} at K2PaperK2Spray. Discreet worldwide shipping.`
         : 'Browse K2 paper sheets, K2 liquid spray, K2 powder and etomidate. Premium quality with discreet worldwide shipping.',
       url: '/products',
       type: 'website',
@@ -72,7 +72,8 @@ function convertToPlainObject(doc) {
 
 // This function fetches products on the server
 async function getProducts(searchParams) {
-  await dbConnect();
+  const conn = await dbConnect();
+  if (!conn) return [];
   
   // First await the entire searchParams object
   const params = await searchParams;
@@ -161,6 +162,10 @@ const categoryMeta = {
     label: 'Etomidate',
     desc: 'High-purity etomidate powders and crystals for research use. Lab-tested, COA included, discreet worldwide shipping.',
   },
+  'vapes-kpods': {
+    label: 'K-Pods & Vapes',
+    desc: 'Pre-filled etomidate K-Pods, disposable vapes and starter kits. Consistent potency, leak-resistant and discreet.',
+  },
 };
 
 export default async function ProductsPage({ searchParams }) {
@@ -209,6 +214,7 @@ export default async function ProductsPage({ searchParams }) {
               { href: '/products?category=k2-paper-sheets', label: 'K2 Paper Sheets', key: 'k2-paper-sheets' },
               { href: '/products?category=k2-liquid-spray', label: 'K2 Liquid Spray', key: 'k2-liquid-spray' },
               { href: '/products?category=k2-powder', label: 'K2 Powder', key: 'k2-powder' },
+              { href: '/products?category=vapes-kpods', label: 'K-Pods & Vapes', key: 'vapes-kpods' },
             ].map(({ href, label, key }) => {
               const active = label === 'All' ? !selectedCategory : catKey === key;
               return (

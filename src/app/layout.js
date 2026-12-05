@@ -1,4 +1,4 @@
-import { Space_Grotesk } from "next/font/google";
+import { Space_Grotesk, Inter } from "next/font/google";
 import "./globals.css";
 import { Toaster } from "react-hot-toast";
 
@@ -13,29 +13,38 @@ import WhatsAppButton from "@/components/common/WhatsAppButton";
 import AuthProvider from "@/components/auth/AuthProvider";
 import CartProvider from "@/components/cart/CartProvider";
 
-const spaceGrotesk = Space_Grotesk({
+const grotesk = Space_Grotesk({
   subsets: ["latin"],
-  weight: ['400', '500', '600', '700'],
+  weight: ['500', '600', '700'],
+  variable: '--font-display',
   display: 'swap',
   preload: true,
 });
 
-const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://k2paperliquid.com';
+const inter = Inter({
+  subsets: ["latin"],
+  variable: '--font-sans',
+  display: 'swap',
+  preload: true,
+});
+
+const BASE_URL = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2paperk2spray.com';
 
 export const metadata = {
   metadataBase: new URL(BASE_URL),
   title: {
-    default: 'K2PaperLiquid | K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate',
-    template: '%s | K2PaperLiquid',
+    default: 'K2PaperK2Spray | K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate',
+    template: '%s | K2PaperK2Spray',
   },
-  description: 'Buy K2 paper sheets, K2 liquid spray, cannabinoid K2 powder and research-grade etomidate online at K2PaperLiquid.com. Premium quality, discreet packaging and fast worldwide shipping.',
+  description: 'Buy K2 paper sheets, K2 liquid spray, cannabinoid K2 powder and research-grade etomidate online at K2PaperK2Spray.com. Premium quality, discreet packaging and fast worldwide shipping.',
   keywords: [
     'k2 paper sheets', 'k2 paper', 'k2 liquid spray', 'k2 spray', 'k2 powder',
     'cannabinoids k2 powder', 'k2 spice', 'k2 spice paper',
     'etomidate', 'etomidate powder', 'etomidate for sale', 'buy etomidate',
-    'buy k2 online', 'k2 for sale', 'k2paperliquid',
+    'k-pods', 'etomidate k-pods', 'etomidate vape', 'vape pods',
+    'buy k2 online', 'k2 for sale', 'k2paperk2spray', 'k2 paper k2 spray',
   ],
-  other: { 'theme-color': '#16a34a' },
+  other: { 'theme-color': '#1f266d' },
   robots: {
     index: true,
     follow: true,
@@ -51,23 +60,23 @@ export const metadata = {
     type: 'website',
     locale: 'en_US',
     url: BASE_URL,
-    siteName: 'K2PaperLiquid',
-    title: 'K2PaperLiquid | K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate',
+    siteName: 'K2PaperK2Spray',
+    title: 'K2PaperK2Spray | K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate',
     description: 'Premium K2 paper sheets, K2 liquid spray, K2 powder and research-grade etomidate. Worldwide discreet shipping.',
     images: [
       {
-        url: `${BASE_URL}/images/logo.png`,
-        width: 1200,
-        height: 630,
-        alt: 'K2PaperLiquid — K2 Paper, Spray, Powder & Etomidate',
+        url: `${BASE_URL}/images/home/k2-paper.jpg`,
+        width: 1600,
+        height: 1199,
+        alt: 'K2PaperK2Spray — K2 Paper, Spray, Powder & Etomidate',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'K2PaperLiquid | K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate',
+    title: 'K2PaperK2Spray | K2 Paper Sheets, K2 Liquid Spray, K2 Powder & Etomidate',
     description: 'Premium K2 paper sheets, K2 liquid spray, K2 powder and research-grade etomidate. Worldwide discreet shipping.',
-    images: [`${BASE_URL}/images/logo.png`],
+    images: [`${BASE_URL}/images/home/k2-paper.jpg`],
   },
   icons: {
     icon: [
@@ -99,7 +108,7 @@ export default function RootLayout({ children }) {
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
-      <body className={`${spaceGrotesk.className} font-sans min-h-screen flex flex-col`}>
+      <body className={`${inter.variable} ${grotesk.variable} font-sans min-h-screen flex flex-col`}>
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-50 focus:bg-sky-500 focus:text-white focus:px-4 focus:py-2 focus:rounded"

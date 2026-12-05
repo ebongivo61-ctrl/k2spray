@@ -2,7 +2,7 @@ import dbConnect from '@/lib/utils/db';
 import Product from '@/models/Product';
 
 export default async function sitemap() {
-  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://k2paperliquid.com';
+  const baseUrl = process.env.NEXT_PUBLIC_BASE_URL || 'https://www.k2paperk2spray.com';
 
   // ── Static pages (only URLs that actually exist in the app) ──
   const staticPages = [
@@ -20,12 +20,6 @@ export default async function sitemap() {
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
-    {
-      url: `${baseUrl}/contact`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.7,

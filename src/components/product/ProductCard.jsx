@@ -25,12 +25,12 @@ export default function ProductCard({ product }) {
       whileHover={{ y: -4 }}
       onHoverStart={() => setIsHovered(true)}
       onHoverEnd={() => setIsHovered(false)}
-      className="bg-white rounded-2xl border border-gray-200 overflow-hidden hover:border-sky-300 hover:shadow-lg hover:shadow-sky-50 transition-all duration-300 flex flex-col h-full"
+      className="bg-white rounded-2xl border border-sky-100 overflow-hidden hover:border-sky-300 hover:shadow-lg hover:shadow-sky-100 transition-all duration-300 flex flex-col h-full"
     >
       {/* Image */}
       <Link
         href={`/products/${product.slug || product._id}`}
-        className="relative h-52 w-full overflow-hidden block bg-gray-50"
+        className="relative aspect-square w-full overflow-hidden block bg-paper"
         aria-label={`View ${product.name}`}
       >
         {product.images && product.images.length > 0 ? (
@@ -47,7 +47,7 @@ export default function ProductCard({ product }) {
               className="object-cover"
               loading="lazy"
               quality={85}
-              onError={(e) => { e.target.onerror = null; e.target.src = '/images/Laboratory-Science.jpg'; }}
+              onError={(e) => { e.target.onerror = null; e.target.src = '/images/home/lab-glassware.jpg'; }}
             />
           </motion.div>
         ) : (
@@ -57,7 +57,7 @@ export default function ProductCard({ product }) {
         )}
 
         {/* Category badge */}
-        <span className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-sky-600 text-[10px] font-bold uppercase tracking-wide px-2.5 py-1 rounded-lg border border-sky-100 shadow-sm">
+        <span className="absolute top-3 left-3 bg-white/90 backdrop-blur-sm text-sky-700 text-[10px] font-black uppercase tracking-widest px-2.5 py-1 rounded-lg border border-sky-100 shadow-sm">
           {product.category}
         </span>
 
@@ -72,7 +72,7 @@ export default function ProductCard({ product }) {
       {/* Content */}
       <div className="p-4 flex flex-col flex-1">
         <Link href={`/products/${product.slug || product._id}`}>
-          <h3 className="text-gray-900 font-bold text-sm leading-snug hover:text-sky-500 transition-colors line-clamp-1 mb-1">
+          <h3 className="font-display text-ink font-bold text-sm leading-snug hover:text-sky-600 transition-colors line-clamp-1 mb-1">
             {product.name || 'Unnamed Product'}
           </h3>
         </Link>
@@ -83,7 +83,7 @@ export default function ProductCard({ product }) {
             {[...Array(5)].map((_, i) => (
               <FaStar
                 key={i}
-                className={`w-3 h-3 ${i < Math.round(product.rating) ? 'text-amber-400' : 'text-gray-200'}`}
+                className={`w-3 h-3 ${i < Math.round(product.rating) ? 'text-accent' : 'text-gray-200'}`}
               />
             ))}
           </div>
@@ -93,16 +93,16 @@ export default function ProductCard({ product }) {
         {/* Price + button */}
         <div className="flex items-center justify-between mt-auto pt-3 border-t border-gray-100">
           <div>
-            <span className="text-gray-900 font-black text-lg">&euro;{displayPrice.toFixed(2)}</span>
+            <span className="text-ink font-black text-lg">&euro;{displayPrice.toFixed(2)}</span>
             {product.priceVariants && product.priceVariants.length > 1 && (
-              <span className="text-gray-900 text-xs ml-1">+</span>
+              <span className="text-gray-500 text-xs ml-1">+</span>
             )}
           </div>
           <Link
             href={`/products/${product.slug || product._id}`}
-            className="bg-sky-500 hover:bg-sky-600 text-white text-xs font-bold px-4 py-2 rounded-xl transition-colors flex items-center gap-1.5"
+            className="bg-sky-700 hover:bg-accent hover:text-ink text-white text-xs font-bold px-4 py-2 rounded-xl transition-colors flex items-center gap-1.5"
           >
-            View <span className="text-[10px]">&rarr;</span>
+            Shop now <span className="text-[10px]">&rarr;</span>
           </Link>
         </div>
       </div>

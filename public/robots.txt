@@ -21,5 +21,7 @@ Disallow: /profile
 Disallow: /auth/
 Disallow: /auth/*
 Disallow: /login
+Disallow: /account
+Disallow: /account/*
 
-Sitemap: https://k2paperliquid.com/sitemap.xml
+Sitemap: https://www.k2paperk2spray.com/sitemap.xml

@@ -8,35 +8,39 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        // K2 green theme — 'sky' is remapped so every existing sky-* class picks up the new brand color
+        // K2PaperK2Spray ink theme — 'sky' is remapped so every existing sky-* class picks up the new brand color
         sky: {
-          50: '#f0fdf4',
-          100: '#dcfce7',
-          200: '#bbf7d0',
-          300: '#86efac',
-          400: '#4ade80',
-          500: '#16a34a',
-          600: '#15803d',
-          700: '#166534',
-          800: '#14532d',
-          900: '#052e16',
+          50: '#eef0fb',
+          100: '#dde1f6',
+          200: '#bcc3ec',
+          300: '#8e98da',
+          400: '#5c68c2',
+          500: '#2f3a9e',
+          600: '#262f86',
+          700: '#1f266d',
+          800: '#181d55',
+          900: '#10143a',
         },
         cyan: {
-          300: '#bef264',
-          400: '#a3e635',
-          500: '#84cc16',
-          600: '#65a30d',
+          50: '#f0fdf4',
+          300: '#86efac',
+          400: '#4ade80',
+          500: '#22c55e',
+          600: '#16a34a',
+          700: '#15803d',
         },
         primary: {
-          DEFAULT: '#16a34a',
+          DEFAULT: '#2f3a9e',
+          dark: '#1f266d',
+          light: '#5c68c2',
+        },
+        accent: {
+          DEFAULT: '#22c55e',
           dark: '#15803d',
           light: '#4ade80',
         },
-        accent: {
-          DEFAULT: '#84cc16',
-          dark: '#65a30d',
-          light: '#a3e635',
-        },
+        paper: '#f7f5ef',
+        ink: '#10143a',
         dark: {
           DEFAULT: '#f3f4f6', // Gray-100
           lighter: '#f9fafb', // Gray-50
@@ -44,7 +48,8 @@ module.exports = {
         },
       },
       fontFamily: {
-        sans: ['"Space Grotesk"', 'system-ui', 'sans-serif'],
+        sans: ['var(--font-sans)', 'system-ui', 'sans-serif'],
+        display: ['var(--font-display)', 'system-ui', 'sans-serif'],
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',
@@ -61,8 +66,8 @@ module.exports = {
           '100%': { backgroundPosition: '200% center' },
         },
         glowPulse: {
-          '0%, 100%': { boxShadow: '0 0 10px rgba(22,163,74,0.3)' },
-          '50%': { boxShadow: '0 0 25px rgba(22,163,74,0.7), 0 0 50px rgba(22,163,74,0.3)' },
+          '0%, 100%': { boxShadow: '0 0 10px rgba(47,58,158,0.3)' },
+          '50%': { boxShadow: '0 0 25px rgba(47,58,158,0.7), 0 0 50px rgba(47,58,158,0.3)' },
         },
       },
     },

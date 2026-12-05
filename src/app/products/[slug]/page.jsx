@@ -66,12 +66,14 @@ export default function ProductDetailPage() {
     const cat = (product?.category || '').toLowerCase();
     if (cat === 'k2-paper-sheets') return 'A4 sheet';
     if (cat === 'k2-liquid-spray') return 'ml';
+    if (cat === 'vapes-kpods') return 'pod';
     return 'g';
   };
 
   const formatUnit = (product, qty) => {
     const unit = unitLabel(product);
     if (unit === 'A4 sheet') return `${qty} ${qty === 1 ? 'A4 sheet' : 'A4 sheets'}`;
+    if (unit === 'pod') return `${qty} ${qty === 1 ? 'pod' : 'pods'}`;
     if (unit === 'g' && qty >= 1000) return `${qty / 1000}kg`;
     return `${qty}${unit}`;
   };
