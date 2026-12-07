@@ -166,7 +166,7 @@ function HeroDivider() {
 
 /* -- K2 Categories -- */
 const k2Categories = [
-  { n: '01', href: '/products?category=k2-paper-sheets', img: '/images/home/k2-paper.jpg', title: 'K2 Paper Sheets', desc: 'Evenly coated A4 and letter-size infused sheets. Strong, odourless and discreet.' },
+  { n: '01', href: '/products?category=k2-paper-sheets', img: '/images/k2-paper/ak47-k2-paper.webp', title: 'K2 Paper Sheets', desc: 'Evenly coated A4 and letter-size infused sheets. Strong, odourless and discreet.' },
   { n: '02', href: '/products?category=k2-powder', img: '/images/home/k2-powder.jpg', title: 'K2 Powder', desc: 'Pure cannabinoid powder for making your own paper, spray or blends.' },
 ];
 
@@ -490,7 +490,7 @@ function CTABanner() {
               <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white text-ink transition-transform group-hover:translate-x-0.5"><HiArrowRight size={16} /></span>
             </Link>
           </div>
-          <a href="https://t.me/+19102279379" target="_blank" rel="noopener noreferrer" className="group lg:col-span-4 bg-ink rounded-[2rem] p-8 md:p-10 flex flex-col justify-between min-h-[220px]">
+          <a href="https://t.me/redroom66888" target="_blank" rel="noopener noreferrer" className="group lg:col-span-4 bg-ink rounded-[2rem] p-8 md:p-10 flex flex-col justify-between min-h-[220px]">
             <span className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-white/10 border border-white/15 text-accent self-start"><HiArrowRight size={22} className="-rotate-45 transition-transform group-hover:translate-x-0.5 group-hover:-translate-y-0.5" /></span>
             <div className="mt-8">
               <h3 className="font-display text-white font-bold text-2xl md:text-3xl tracking-tight">Message us on Telegram</h3>

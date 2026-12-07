@@ -61,10 +61,10 @@ export default function Footer() {
 
             {/* Contact quick links */}
             <div className="space-y-2">
-              <a href="https://t.me/+19102279379" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-sm text-paper/60 hover:text-white transition-colors">
-                <FaTelegramPlane className="text-sky-300 text-xs shrink-0" /> Telegram &mdash; +1 910 227 9379
+              <a href="https://t.me/redroom66888" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-sm text-paper/60 hover:text-white transition-colors">
+                <FaTelegramPlane className="text-sky-300 text-xs shrink-0" /> Telegram &mdash; @redroom66888
               </a>
-              <a href="https://wa.me/19062613088" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-sm text-paper/60 hover:text-white transition-colors">
+              <a href="https://wa.me/19375273944" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2.5 text-sm text-paper/60 hover:text-white transition-colors">
                 <FaWhatsapp className="text-green-400 text-xs shrink-0" /> WhatsApp Support
               </a>
 

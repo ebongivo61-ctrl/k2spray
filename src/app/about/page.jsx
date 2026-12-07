@@ -74,7 +74,7 @@ export default function AboutPage() {
                     Browse products
                     <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-accent text-ink transition-transform group-hover:translate-x-0.5"><HiOutlineArrowRight size={16} /></span>
                   </Link>
-                  <a href="https://wa.me/19062613088" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-sky-200 hover:border-ink text-ink font-bold px-7 py-4 rounded-full transition-all text-sm">
+                  <a href="https://wa.me/19375273944" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border border-sky-200 hover:border-ink text-ink font-bold px-7 py-4 rounded-full transition-all text-sm">
                     Contact us
                   </a>
                 </div>
@@ -206,7 +206,7 @@ export default function AboutPage() {
                 Browse products
                 <span className="inline-flex items-center justify-center w-10 h-10 rounded-full bg-white text-ink transition-transform group-hover:translate-x-0.5"><HiOutlineArrowRight size={16} /></span>
               </Link>
-              <a href="https://wa.me/19062613088" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-2 border-ink/20 hover:border-ink text-ink font-bold px-7 py-4 rounded-full transition-all text-sm">
+              <a href="https://wa.me/19375273944" target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 border-2 border-ink/20 hover:border-ink text-ink font-bold px-7 py-4 rounded-full transition-all text-sm">
                 WhatsApp us
               </a>
             </div>

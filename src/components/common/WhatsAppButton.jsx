@@ -1,9 +1,9 @@
 import { FaWhatsapp, FaTelegramPlane } from 'react-icons/fa';
 
 export default function WhatsAppButton() {
-  const whatsappNumber = '19062613088'; // +1 906-261-3088
+  const whatsappNumber = '19375273944'; // +1 937-527-3944
   const whatsappUrl = `https://wa.me/${whatsappNumber}`;
-  const telegramUrl = 'https://t.me/+19102279379'; // +1 910 227 9379
+  const telegramUrl = 'https://t.me/redroom66888'; // @redroom66888
 
   return (
     <>

@@ -199,7 +199,7 @@ export default function HeroCarousel() {
                   <FaArrowRight size={12} className="transition-transform group-hover:translate-x-1" />
                 </Link>
                 <a
-                  href="https://wa.me/19062613088"
+                  href="https://wa.me/19375273944"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 bg-white/[0.08] hover:bg-white/[0.15] backdrop-blur-sm border border-white/[0.15] text-white font-semibold px-8 py-4 rounded-2xl transition-all hover:-translate-y-1 text-base"
